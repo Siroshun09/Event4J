@@ -21,32 +21,11 @@
  *     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  *     SOFTWARE.
  */
-
 plugins {
-    alias(libs.plugins.jcommon)
-    alias(libs.plugins.aggregated.javadoc)
-    alias(libs.plugins.mavenPublication)
     alias(libs.plugins.mavenCentralPortal)
+    // Applied in the modules: loaded here once, so that the modules share the plugin classes (and Spotless' build service)
+    alias(libs.plugins.javaLib) apply false
+    alias(libs.plugins.jcommon) apply false
 }
 
-jcommon {
-    javaVersion = JavaVersion.VERSION_21
-
-    setupJUnit(libs.junit.bom)
-    commonDependencies {
-        compileOnlyApi(libs.annotations)
-        testImplementation(libs.junit.jupiter)
-    }
-}
-
-aggregatedJavadoc {
-    name = "Event4J"
-}
-
-mavenPublication {
-    localRepository(mavenCentralPortal.stagingDirectory)
-    description("An event library for Java.")
-    mitLicense()
-    developer("Siroshun09")
-    github("Siroshun09/Event4J")
-}
+centralPortal { modules(":event4j-api", ":event4j-tree") }
