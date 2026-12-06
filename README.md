@@ -1,7 +1,7 @@
 ![Maven Central](https://img.shields.io/maven-central/v/dev.siroshun.event4j/event4j-api)
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/Siroshun09/Event4J/build.yml?branch=master)
 ![GitHub](https://img.shields.io/github/license/Siroshun09/Event4J)
-[![Javadoc](https://img.shields.io/badge/javadoc-page-orange)](https://siroshun09.github.io/Event4J/latest)
+[![Javadoc](https://img.shields.io/badge/javadoc-page-orange)](https://javadoc.io/doc/dev.siroshun.event4j/event4j-api)
 
 # Event4J
 
@@ -41,7 +41,7 @@ dependencies {
 
 ## Documentations
 
-Javadoc: https://siroshun09.github.io/Event4J/latest
+Javadoc: https://javadoc.io/doc/dev.siroshun.event4j/event4j-api
 
 ## License
 
